@@ -1,9 +1,9 @@
 ---
 layout: page
-title: "Typesafe Jev"
+title: "Best TypeSafe Jev Skills, Agents & MCP Servers in 2026"
 permalink: /agent-skills/scenario/typesafe-jev/
 ---
 
-# Typesafe Jev
+# Best TypeSafe Jev Skills, Agents & MCP Servers in 2026
 
 暂无工具数据。

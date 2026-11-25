@@ -1,9 +1,9 @@
 ---
 layout: page
-title: "Image Generation"
+title: "Best Image Generation Skills for Claude Code in 2026"
 permalink: /agent-skills/scenario/image-generation/
 ---
 
-# Image Generation
+# Best Image Generation Skills for Claude Code in 2026
 
 暂无工具数据。

@@ -1,9 +1,9 @@
 ---
 layout: page
-title: "Ai Design"
+title: "Best Claude Design Skills for Frontend & UI in 2026"
 permalink: /agent-skills/scenario/ai-design/
 ---
 
-# Ai Design
+# Best Claude Design Skills for Frontend & UI in 2026
 
 暂无工具数据。

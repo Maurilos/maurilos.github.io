@@ -1,9 +1,9 @@
 ---
 layout: page
-title: "Claude Video Skills"
+title: "Best Claude Video Editing & Remotion Skills in 2026"
 permalink: /agent-skills/scenario/claude-video-skills/
 ---
 
-# Claude Video Skills
+# Best Claude Video Editing & Remotion Skills in 2026
 
 暂无工具数据。

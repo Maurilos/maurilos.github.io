@@ -1,5 +1,10 @@
 [
   {
+    "slug": "zh",
+    "source_url": "https://agentskillshub.top/best/zh/",
+    "local_url": "/agent-skills/scenario/zh/"
+  },
+  {
     "slug": "ppt-presentation",
     "source_url": "https://agentskillshub.top/best/ppt-presentation/",
     "local_url": "/agent-skills/scenario/ppt-presentation/"
@@ -8,6 +13,11 @@
     "slug": "claude-video-skills",
     "source_url": "https://agentskillshub.top/best/claude-video-skills/",
     "local_url": "/agent-skills/scenario/claude-video-skills/"
+  },
+  {
+    "slug": "animation-skills",
+    "source_url": "https://agentskillshub.top/best/animation-skills/",
+    "local_url": "/agent-skills/scenario/animation-skills/"
   },
   {
     "slug": "typesafe-jev",
@@ -35,6 +45,11 @@
     "local_url": "/agent-skills/scenario/image-generation/"
   },
   {
+    "slug": "3d-mcp",
+    "source_url": "https://agentskillshub.top/best/3d-mcp/",
+    "local_url": "/agent-skills/scenario/3d-mcp/"
+  },
+  {
     "slug": "knowledge-base",
     "source_url": "https://agentskillshub.top/best/knowledge-base/",
     "local_url": "/agent-skills/scenario/knowledge-base/"
@@ -43,20 +58,5 @@
     "slug": "obsidian-second-brain",
     "source_url": "https://agentskillshub.top/best/obsidian-second-brain/",
     "local_url": "/agent-skills/scenario/obsidian-second-brain/"
-  },
-  {
-    "slug": "anti-slop",
-    "source_url": "https://agentskillshub.top/best/anti-slop/",
-    "local_url": "/agent-skills/scenario/anti-slop/"
-  },
-  {
-    "slug": "skill-management-tools",
-    "source_url": "https://agentskillshub.top/best/skill-management-tools/",
-    "local_url": "/agent-skills/scenario/skill-management-tools/"
-  },
-  {
-    "slug": "mcp-database",
-    "source_url": "https://agentskillshub.top/best/mcp-database/",
-    "local_url": "/agent-skills/scenario/mcp-database/"
   }
 ]

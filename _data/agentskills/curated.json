@@ -1,5 +1,13 @@
 [
   {
+    "title": "按场景发现最佳 AI Agent 工具",
+    "source_url": "https://agentskillshub.top/best/zh/",
+    "slug": "zh",
+    "local_url": "/agent-skills/scenario/zh/",
+    "quick_pick": {},
+    "tools": []
+  },
+  {
     "title": "Best PPT Skills for Codex & Claude Code in 2026",
     "source_url": "https://agentskillshub.top/best/ppt-presentation/",
     "slug": "ppt-presentation",
@@ -8,58 +16,68 @@
     "tools": []
   },
   {
-    "title": "Claude Video Skills",
+    "title": "Best Claude Video Editing & Remotion Skills in 2026",
     "source_url": "https://agentskillshub.top/best/claude-video-skills/",
     "slug": "claude-video-skills",
     "local_url": "/agent-skills/scenario/claude-video-skills/",
     "quick_pick": {},
-    "tools": [],
-    "error": "HTTPSConnectionPool(host='agentskillshub.top', port=443): Max retries exceeded with url: /best/claude-video-skills/ (Caused by NameResolutionError(\"HTTPSConnection(host='agentskillshub.top', port=443): Failed to resolve 'agentskillshub.top' ([Errno -5] No address associated with hostname)\"))"
+    "tools": []
   },
   {
-    "title": "Typesafe Jev",
+    "title": "Best Claude Animation & Motion Graphics Skills in 2026",
+    "source_url": "https://agentskillshub.top/best/animation-skills/",
+    "slug": "animation-skills",
+    "local_url": "/agent-skills/scenario/animation-skills/",
+    "quick_pick": {},
+    "tools": []
+  },
+  {
+    "title": "Best TypeSafe Jev Skills, Agents & MCP Servers in 2026",
     "source_url": "https://agentskillshub.top/best/typesafe-jev/",
     "slug": "typesafe-jev",
     "local_url": "/agent-skills/scenario/typesafe-jev/",
     "quick_pick": {},
-    "tools": [],
-    "error": "HTTPSConnectionPool(host='agentskillshub.top', port=443): Max retries exceeded with url: /best/typesafe-jev/ (Caused by NameResolutionError(\"HTTPSConnection(host='agentskillshub.top', port=443): Failed to resolve 'agentskillshub.top' ([Errno -5] No address associated with hostname)\"))"
+    "tools": []
   },
   {
-    "title": "Claude Code Hooks",
+    "title": "Best Claude Code Hooks, Subagents & Statusline Tools in 2026",
     "source_url": "https://agentskillshub.top/best/claude-code-hooks/",
     "slug": "claude-code-hooks",
     "local_url": "/agent-skills/scenario/claude-code-hooks/",
     "quick_pick": {},
-    "tools": [],
-    "error": "HTTPSConnectionPool(host='agentskillshub.top', port=443): Max retries exceeded with url: /best/claude-code-hooks/ (Caused by NameResolutionError(\"HTTPSConnection(host='agentskillshub.top', port=443): Failed to resolve 'agentskillshub.top' ([Errno -5] No address associated with hostname)\"))"
+    "tools": []
   },
   {
-    "title": "Codex Skills",
+    "title": "Best OpenAI Codex Skills in 2026",
     "source_url": "https://agentskillshub.top/best/codex-skills/",
     "slug": "codex-skills",
     "local_url": "/agent-skills/scenario/codex-skills/",
     "quick_pick": {},
-    "tools": [],
-    "error": "HTTPSConnectionPool(host='agentskillshub.top', port=443): Max retries exceeded with url: /best/codex-skills/ (Caused by NameResolutionError(\"HTTPSConnection(host='agentskillshub.top', port=443): Failed to resolve 'agentskillshub.top' ([Errno -5] No address associated with hostname)\"))"
+    "tools": []
   },
   {
-    "title": "Ai Design",
+    "title": "Best Claude Design Skills for Frontend & UI in 2026",
     "source_url": "https://agentskillshub.top/best/ai-design/",
     "slug": "ai-design",
     "local_url": "/agent-skills/scenario/ai-design/",
     "quick_pick": {},
-    "tools": [],
-    "error": "HTTPSConnectionPool(host='agentskillshub.top', port=443): Max retries exceeded with url: /best/ai-design/ (Caused by NameResolutionError(\"HTTPSConnection(host='agentskillshub.top', port=443): Failed to resolve 'agentskillshub.top' ([Errno -5] No address associated with hostname)\"))"
+    "tools": []
   },
   {
-    "title": "Image Generation",
+    "title": "Best Image Generation Skills for Claude Code in 2026",
     "source_url": "https://agentskillshub.top/best/image-generation/",
     "slug": "image-generation",
     "local_url": "/agent-skills/scenario/image-generation/",
     "quick_pick": {},
-    "tools": [],
-    "error": "HTTPSConnectionPool(host='agentskillshub.top', port=443): Max retries exceeded with url: /best/image-generation/ (Caused by NameResolutionError(\"HTTPSConnection(host='agentskillshub.top', port=443): Failed to resolve 'agentskillshub.top' ([Errno -5] No address associated with hostname)\"))"
+    "tools": []
+  },
+  {
+    "title": "Best Blender, Unity & Godot MCP and 3D Skills in 2026",
+    "source_url": "https://agentskillshub.top/best/3d-mcp/",
+    "slug": "3d-mcp",
+    "local_url": "/agent-skills/scenario/3d-mcp/",
+    "quick_pick": {},
+    "tools": []
   },
   {
     "title": "Best LLM Wiki & AI Knowledge Base Tools in 2026",
@@ -74,30 +92,6 @@
     "source_url": "https://agentskillshub.top/best/obsidian-second-brain/",
     "slug": "obsidian-second-brain",
     "local_url": "/agent-skills/scenario/obsidian-second-brain/",
-    "quick_pick": {},
-    "tools": []
-  },
-  {
-    "title": "Best Humanizer Skills & AI Slop Detectors in 2026",
-    "source_url": "https://agentskillshub.top/best/anti-slop/",
-    "slug": "anti-slop",
-    "local_url": "/agent-skills/scenario/anti-slop/",
-    "quick_pick": {},
-    "tools": []
-  },
-  {
-    "title": "Best Claude Skills Managers & CLIs in 2026",
-    "source_url": "https://agentskillshub.top/best/skill-management-tools/",
-    "slug": "skill-management-tools",
-    "local_url": "/agent-skills/scenario/skill-management-tools/",
-    "quick_pick": {},
-    "tools": []
-  },
-  {
-    "title": "Best Supabase MCP, Postgres MCP & DB MCP Servers in 2026",
-    "source_url": "https://agentskillshub.top/best/mcp-database/",
-    "slug": "mcp-database",
-    "local_url": "/agent-skills/scenario/mcp-database/",
     "quick_pick": {},
     "tools": []
   }

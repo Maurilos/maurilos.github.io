@@ -1,9 +1,9 @@
 ---
 layout: page
-title: "Claude Code Hooks"
+title: "Best Claude Code Hooks, Subagents & Statusline Tools in 2026"
 permalink: /agent-skills/scenario/claude-code-hooks/
 ---
 
-# Claude Code Hooks
+# Best Claude Code Hooks, Subagents & Statusline Tools in 2026
 
 暂无工具数据。
